@@ -1,5 +1,3 @@
-# Titanic-Logistic-Regression
-
 # Titanic Survival Prediction using Logistic Regression
 
 This project predicts whether a passenger survived the Titanic disaster using **Logistic Regression** and Python's machine learning libraries.
